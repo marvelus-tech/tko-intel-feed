@@ -1,6 +1,222 @@
 {
   "episodes": [
     {
+      "id": "d0f39dec-a709-4a5a-abaa-c8d47d8db1f2",
+      "guid": "d0f39dec-a709-4a5a-abaa-c8d47d8db1f2",
+      "title": "She Makes $100K/Month From Mystery Shopping ($0 to Start) - Ep. #355",
+      "date": "2026-11-24",
+      "publishDate": "2026-11-24",
+      "publishedAt": "2026-11-24T11:00:01.000Z",
+      "episodeNumber": 355,
+      "audioUrl": "https://anchor.fm/s/10796c924/podcast/play/130015265/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F437502599-44100-2-e1e6e8e0efa97.mp3",
+      "descriptionExcerpt": "Mercedes Eckert did her first mystery shop in 2013 for US$10 at a gas station. She has since trained over 25,000 mystery shoppers and her middleman business did US$1.5M last year. Big companies pay real people to secretly check their stores, and AI cannot do it. She covers what shoppers actually mak",
+      "description": "Mercedes Eckert did her first mystery shop in 2013 for US$10 at a gas station. She has since trained over 25,000 mystery shoppers and her middleman business did US$1.5M last year. Big companies pay real people to secretly check their stores, and AI cannot do it. She covers what shoppers actually make, how the middleman model works, how people try to fake shops and get caught, and the 15 second video that took her from US$365K to US$1.2M.",
+      "source": "rss+research",
+      "duration": "00:47:32",
+      "durationSeconds": 2852,
+      "durationLabel": "47:32",
+      "tags": [
+        "Mystery Shopping",
+        "Middleman",
+        "Field Work",
+        "Short Form Video",
+        "Local Service"
+      ],
+      "transcript": null,
+      "intelligence": [
+        {
+          "idea": "Sell mystery shop audits to Melbourne cafes, bars and retailers as a MarvelUs service: a real visit plus an AI written report (service, cleanliness, upsell, Google profile check) for about A$149 to A$249 a shop, pitched to the same venues already in the sandwich-board and Decode directory pipelines",
+          "ideaName": "Sell mystery shop audits to Melbourne cafes, bars and retailers as a MarvelUs service: a real visit plus an AI written report (service, cleanliness, upsell, Google profile check) for about A$149 to A$249 a shop, pitched to the same venues already in the sandwich-board and Decode directory pipelines",
+          "category": "Local B2B Service",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "First paid audit in 2 to 3 weeks; a small shopper pool in 6 to 8 weeks",
+          "tools": [
+            "Personal ABN for contractor work",
+            "Google Forms or Typeform shop checklist",
+            "Grok Bot report writer",
+            "Stripe invoicing",
+            "Decode and sandwich-board venue lists"
+          ],
+          "toolsNeeded": [
+            "Personal ABN for contractor work",
+            "Google Forms or Typeform shop checklist",
+            "Grok Bot report writer",
+            "Stripe invoicing",
+            "Decode and sandwich-board venue lists"
+          ],
+          "revenue": "A$149 to A$249 per audit; 20 audits a month is about A$3K to A$5K, with a monthly retainer upsell",
+          "revenueFigures": [
+            "Mercedes's business did US$1.5M last year",
+            "Trained over 25,000 shoppers",
+            "First shop paid US$10"
+          ],
+          "insight": "Strong fit: O already has the venue relationships (sandwich boards, Decode St Kilda, Footscray, Brunswick), a personal ABN for mystery shopping, and AI to write reports fast. National agencies serve chains; independent venues are underserved. Validate by offering 3 free audits to existing contacts and asking for a paid repeat.",
+          "notes": "Strong fit: O already has the venue relationships (sandwich boards, Decode St Kilda, Footscray, Brunswick), a personal ABN for mystery shopping, and AI to write reports fast. National agencies serve chains; independent venues are underserved. Validate by offering 3 free audits to existing contacts and asking for a paid repeat.",
+          "matchScore": 7
+        },
+        {
+          "idea": "Do paid mystery shops in Melbourne under O's personal ABN through national agencies (Secret Customer Australia, Mystery Customer, Above Benchmark, The Realise Group) to learn the checklists and report formats before selling direct",
+          "ideaName": "Do paid mystery shops in Melbourne under O's personal ABN through national agencies (Secret Customer Australia, Mystery Customer, Above Benchmark, The Realise Group) to learn the checklists and report formats before selling direct",
+          "category": "Side Income / Research",
+          "barrier": "Very Low",
+          "barrierLevel": "Very Low",
+          "timeline": "Sign up this week; first shops within 1 to 2 weeks",
+          "tools": [
+            "Personal ABN",
+            "Smartphone",
+            "Agency shopper accounts"
+          ],
+          "toolsNeeded": [
+            "Personal ABN",
+            "Smartphone",
+            "Agency shopper accounts"
+          ],
+          "revenue": "Small per shop fees plus reimbursed purchases; mainly a training ground",
+          "revenueFigures": [
+            "First shop paid US$10 in under 10 minutes"
+          ],
+          "insight": "Low cash upside alone, but it is the cheapest way to copy professional audit templates for the direct-to-venue play above. Agencies found recruiting in Melbourne in Oct 2026 job posts.",
+          "notes": "Low cash upside alone, but it is the cheapest way to copy professional audit templates for the direct-to-venue play above. Agencies found recruiting in Melbourne in Oct 2026 job posts.",
+          "matchScore": 5
+        },
+        {
+          "idea": "Copy her hook format: one 15 second proof video per MarvelUs offer (vending, sandwich boards, AI voice) with a single number and a single claim, posted to TikTok, Reels and Shorts",
+          "ideaName": "Copy her hook format: one 15 second proof video per MarvelUs offer (vending, sandwich boards, AI voice) with a single number and a single claim, posted to TikTok, Reels and Shorts",
+          "category": "Marketing",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "1 week to film 5 to 10 clips",
+          "tools": [
+            "Phone",
+            "CapCut",
+            "TikTok, Instagram, YouTube Shorts"
+          ],
+          "toolsNeeded": [
+            "Phone",
+            "CapCut",
+            "TikTok, Instagram, YouTube Shorts"
+          ],
+          "revenue": "Indirect; lead gen for existing offers",
+          "revenueFigures": [
+            "One 15 second video took her from US$365K to US$1.2M"
+          ],
+          "insight": "Useful habit, not a standalone business. Pair with the micro creator approach from Ep. #353.",
+          "notes": "Useful habit, not a standalone business. Pair with the micro creator approach from Ep. #353.",
+          "matchScore": 4
+        }
+      ]
+    },
+    {
+      "id": "01521c8c-e148-4293-89ca-e45c7f28aa51",
+      "guid": "01521c8c-e148-4293-89ca-e45c7f28aa51",
+      "title": "I Hate QuickBooks So Much I Built My Own. Week One Results - Ep. #354",
+      "date": "2026-11-20",
+      "publishDate": "2026-11-20",
+      "publishedAt": "2026-11-20T11:00:01.000Z",
+      "episodeNumber": 354,
+      "audioUrl": "https://anchor.fm/s/10796c924/podcast/play/129802278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F437214975-44100-2-5742c80b50ce58.mp3",
+      "descriptionExcerpt": "Chris launched Lazybooks, his QuickBooks competitor, on 9 Nov 2026. In 8 days 663 people signed up and 414 gave a credit card for a 60 day free trial, so revenue is still US$0. He bought the domain 15 months earlier for US$800 on a hunch. He walks through costs, launch numbers, what broke on day one",
+      "description": "Chris launched Lazybooks, his QuickBooks competitor, on 9 Nov 2026. In 8 days 663 people signed up and 414 gave a credit card for a 60 day free trial, so revenue is still US$0. He bought the domain 15 months earlier for US$800 on a hunch. He walks through costs, launch numbers, what broke on day one and wasted money, then five ways to test an idea with no audience for about US$100 using Carrd, Typeform, PickFu, Google Search Console, DataForSEO and press release wires.",
+      "source": "rss+research",
+      "duration": "00:28:44",
+      "durationSeconds": 1724,
+      "durationLabel": "28:44",
+      "tags": [
+        "SaaS",
+        "Idea Validation",
+        "Launch Metrics",
+        "Bookkeeping",
+        "Press Releases"
+      ],
+      "transcript": null,
+      "intelligence": [
+        {
+          "idea": "Run a US$100 validation sprint before any new MarvelUs build: Carrd landing page, Typeform survey, a PickFu poll and DataForSEO keyword volumes, with a card required free trial as the real signal",
+          "ideaName": "Run a US$100 validation sprint before any new MarvelUs build: Carrd landing page, Typeform survey, a PickFu poll and DataForSEO keyword volumes, with a card required free trial as the real signal",
+          "category": "Validation Process",
+          "barrier": "Very Low",
+          "barrierLevel": "Very Low",
+          "timeline": "2 to 5 days per idea",
+          "tools": [
+            "Carrd",
+            "Typeform",
+            "PickFu",
+            "DataForSEO",
+            "Google Search Console",
+            "Stripe"
+          ],
+          "toolsNeeded": [
+            "Carrd",
+            "Typeform",
+            "PickFu",
+            "DataForSEO",
+            "Google Search Console",
+            "Stripe"
+          ],
+          "revenue": "Saves build time; no direct revenue",
+          "revenueFigures": [
+            "663 signups in 8 days",
+            "414 card holders (about 62%)",
+            "US$800 domain bought 15 months earlier"
+          ],
+          "insight": "Direct fit for Grok Bot driven idea testing (cosmetic concierge, ResalePal AU, AI Readiness). Make the card-on-file trial the bar a new build must clear.",
+          "notes": "Direct fit for Grok Bot driven idea testing (cosmetic concierge, ResalePal AU, AI Readiness). Make the card-on-file trial the bar a new build must clear.",
+          "matchScore": 5
+        },
+        {
+          "idea": "Use paid press release wires (EIN Presswire, AB Newswire) for launch PR and cheap authority on new rank-and-rent and Decode directory sites",
+          "ideaName": "Use paid press release wires (EIN Presswire, AB Newswire) for launch PR and cheap authority on new rank-and-rent and Decode directory sites",
+          "category": "SEO / PR",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "1 week per release",
+          "tools": [
+            "EIN Presswire",
+            "AB Newswire",
+            "Google Search Console"
+          ],
+          "toolsNeeded": [
+            "EIN Presswire",
+            "AB Newswire",
+            "Google Search Console"
+          ],
+          "revenue": "Indirect; faster indexing and brand mentions",
+          "revenueFigures": [
+            "Wire releases cost roughly tens to low hundreds of US$ each (estimate)"
+          ],
+          "insight": "Test on one R&R site and one Decode site and watch Search Console impressions for 30 days before rolling out. Wire links are mostly nofollow, so treat it as visibility, not link equity.",
+          "notes": "Test on one R&R site and one Decode site and watch Search Console impressions for 30 days before rolling out. Wire links are mostly nofollow, so treat it as visibility, not link equity.",
+          "matchScore": 5
+        },
+        {
+          "idea": "A simple Australian sole trader bookkeeping app (ABN, GST, BAS ready) with a 60 day card-on-file trial, Lazybooks style",
+          "ideaName": "A simple Australian sole trader bookkeeping app (ABN, GST, BAS ready) with a 60 day card-on-file trial, Lazybooks style",
+          "category": "Vertical SaaS",
+          "barrier": "High",
+          "barrierLevel": "High",
+          "timeline": "3 to 6 months to a credible MVP",
+          "tools": [
+            "Cursor or Replit",
+            "Bank feed API",
+            "Stripe"
+          ],
+          "toolsNeeded": [
+            "Cursor or Replit",
+            "Bank feed API",
+            "Stripe"
+          ],
+          "revenue": "Subscription A$10 to A$20 a month",
+          "revenueFigures": [
+            "414 trial card holders in week one for Lazybooks"
+          ],
+          "insight": "Crowded in AU (Xero, MYOB, QuickBooks, Hnry) and compliance heavy. Not a priority for O; listed for completeness.",
+          "notes": "Crowded in AU (Xero, MYOB, QuickBooks, Hnry) and compliance heavy. Not a priority for O; listed for completeness.",
+          "matchScore": 3
+        }
+      ]
+    },
+    {
       "id": "c840110d-af2f-4906-b1c4-254958c10447",
       "guid": "c840110d-af2f-4906-b1c4-254958c10447",
       "title": "He Listened to This Podcast and Built an $8K/Month App for $20 - Ep. #353",
@@ -12724,18 +12940,18 @@
   ],
   "feed": {
     "title": "The Koerner Office",
-    "updatedAt": "2026-11-18T00:15:00Z",
-    "lastBuilt": "2026-11-18T00:15:00Z"
+    "updatedAt": "2026-11-25T00:20:00Z",
+    "lastBuilt": "2026-11-25T00:20:00Z"
   },
   "intelligenceMeta": {
     "processedEpisodes": 2,
-    "note": "RSS+research batch 353 (Gibb, ResalePal photo resale app US$8K/mo) and 352 (Jaimie Engle, AI ghostwritten books up to US$20K). Blurb based cards; validate against YouTube.",
+    "note": "RSS+research batch 355 (Mercedes Eckert, mystery shopping middleman US$1.5M/yr) and 354 (Lazybooks launch week, US$100 validation). Blurb based cards; validate against YouTube.",
     "lastBatch": [
-      353,
-      352
+      355,
+      354
     ],
-    "lastRunAt": "2026-11-18T00:15:00.000Z",
-    "lastUpdated": "2026-11-18T00:15:00.000Z",
-    "latestEpisode": 353
+    "lastRunAt": "2026-11-25T00:20:00.000Z",
+    "lastUpdated": "2026-11-25T00:20:00.000Z",
+    "latestEpisode": 355
   }
 }
