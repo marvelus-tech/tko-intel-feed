@@ -1,6 +1,215 @@
 {
   "episodes": [
     {
+      "id": "678298c9-d9f4-4c1a-ac62-cd2a48059292",
+      "guid": "678298c9-d9f4-4c1a-ac62-cd2a48059292",
+      "title": "The $1,500/Month Service Almost Nobody Offers Yet - Ep. #357",
+      "date": "2026-12-01",
+      "publishDate": "2026-12-01",
+      "publishedAt": "2026-12-01T11:00:00.000Z",
+      "episodeNumber": 357,
+      "audioUrl": "https://anchor.fm/s/10796c924/podcast/play/130445788/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438086865-44100-2-44c444367df6c.mp3",
+      "descriptionExcerpt": "A tiny form builder called Tally lost about 75% of its Google traffic, and its revenue still doubled. 43% of their new customers now find them by asking ChatGPT, Claude, or Gemini. I broke down the 5 things they did to get AI to recommend them, tested my own businesses on camera (one got named zero ",
+      "description": "A tiny form builder called Tally lost about 75% of its Google traffic, and its revenue still doubled. 43% of their new customers now find them by asking ChatGPT, Claude, or Gemini. I broke down the 5 things they did to get AI to recommend them, tested my own businesses on camera (one got named zero times), and showed you how to offer this as a $500 to $1,500/month service to local businesses. Prompts from the episode: https://drive.google.com/drive/folders/15WyK5jL2lUraQF-oquSQi2c-QA88FwwK Enjoy!",
+      "source": "rss+research",
+      "duration": "00:27:16",
+      "durationSeconds": 1636,
+      "durationLabel": "27:16",
+      "tags": [
+        "AI Search",
+        "GEO",
+        "AEO",
+        "Local SEO",
+        "Recurring Service"
+      ],
+      "intelligence": [
+        {
+          "idea": "Sell an AI search visibility retainer to Melbourne local businesses under MarvelUs: test whether ChatGPT, Claude and Gemini name them for 'best X in suburb' prompts, then fix the gaps (reviews, directory citations, FAQ and comparison pages, schema, Google profile) for about A$500 to A$1,500 a month",
+          "ideaName": "Sell an AI search visibility retainer to Melbourne local businesses under MarvelUs: test whether ChatGPT, Claude and Gemini name them for 'best X in suburb' prompts, then fix the gaps (reviews, directory citations, FAQ and comparison pages, schema, Google profile) for about A$500 to A$1,500 a month",
+          "category": "Local B2B Service",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "Prompt test kit in 1 week; first paid client in 3 to 5 weeks",
+          "tools": [
+            "Episode prompt pack (Google Drive link in show notes)",
+            "ChatGPT, Claude, Gemini, Perplexity",
+            "Google Search Console connector",
+            "Google Business Profile",
+            "Supabase tracker of prompt results per client"
+          ],
+          "toolsNeeded": [
+            "Episode prompt pack (Google Drive link in show notes)",
+            "ChatGPT, Claude, Gemini, Perplexity",
+            "Google Search Console connector",
+            "Google Business Profile",
+            "Supabase tracker of prompt results per client"
+          ],
+          "revenue": "A$500 to A$1,500 per client per month; 5 clients is about A$2.5K to A$7.5K MRR",
+          "revenueFigures": [
+            "Tally lost about 75% of its Google traffic and revenue still doubled",
+            "43% of Tally's new customers find it by asking ChatGPT, Claude or Gemini",
+            "Chris pitches it as a US$500 to US$1,500/month local service"
+          ],
+          "insight": "Strongest fit this week: it is SEO with a new name, and MarvelUs already sells SEO plus Business Assessment. Few Melbourne agencies offer AI answer visibility yet. Lead with a before screenshot showing the business named zero times while a competitor is named. Validate on 3 existing Decode or sandwich-board venues before pricing.",
+          "notes": "Strongest fit this week: it is SEO with a new name, and MarvelUs already sells SEO plus Business Assessment. Few Melbourne agencies offer AI answer visibility yet. Lead with a before screenshot showing the business named zero times while a competitor is named. Validate on 3 existing Decode or sandwich-board venues before pricing.",
+          "matchScore": 9
+        },
+        {
+          "idea": "Add a free 'Does AI recommend you?' check to the MarvelUs Revenue Capture Assessment (AU) and readiness map (USA): run 10 buyer prompts across AI tools and show the business vs its top competitor as the opening hook in outreach",
+          "ideaName": "Add a free 'Does AI recommend you?' check to the MarvelUs Revenue Capture Assessment (AU) and readiness map (USA): run 10 buyer prompts across AI tools and show the business vs its top competitor as the opening hook in outreach",
+          "category": "Lead Magnet",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "1 to 2 weeks to template and automate with Grok Bot",
+          "tools": [
+            "Grok Bot agent running prompts",
+            "Report template (PDF)",
+            "marvelustech@gmail.com outreach"
+          ],
+          "toolsNeeded": [
+            "Grok Bot agent running prompts",
+            "Report template (PDF)",
+            "marvelustech@gmail.com outreach"
+          ],
+          "revenue": "Feeds the A$500 to A$1,500 retainer and digital support sales; no direct revenue",
+          "revenueFigures": [
+            "One of Chris's own businesses was named zero times on camera"
+          ],
+          "insight": "A concrete, verifiable pain line for Email 1 that fits O's structure (compliment, real pain, small fix hint, 10 minute chat). Show the screenshot, keep the solution for the call.",
+          "notes": "A concrete, verifiable pain line for Email 1 that fits O's structure (compliment, real pain, small fix hint, 10 minute chat). Show the screenshot, keep the solution for the call.",
+          "matchScore": 8
+        },
+        {
+          "idea": "Apply Tally's 5 AI recommendation tactics to O's own assets: rank-and-rent sites, the Decode and Self-Care directories, the AI agent specialist directory and marvelus.cc, so AI tools cite them and send calls",
+          "ideaName": "Apply Tally's 5 AI recommendation tactics to O's own assets: rank-and-rent sites, the Decode and Self-Care directories, the AI agent specialist directory and marvelus.cc, so AI tools cite them and send calls",
+          "category": "Owned Asset SEO",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "Ongoing; first pass over 2 weeks",
+          "tools": [
+            "Dev'on for Replit site edits",
+            "Google Search Console connector",
+            "Directory and Reddit style citations"
+          ],
+          "toolsNeeded": [
+            "Dev'on for Replit site edits",
+            "Google Search Console connector",
+            "Directory and Reddit style citations"
+          ],
+          "revenue": "Protects rank-and-rent rent value as Google traffic shifts to AI answers",
+          "revenueFigures": [
+            "Tally doubled revenue while losing about 75% of Google traffic"
+          ],
+          "insight": "Rank-and-rent depends on Google calls; being named by AI is a hedge. Track AI mentions as a site KPI next to map pack rank.",
+          "notes": "Rank-and-rent depends on Google calls; being named by AI is a hedge. Track AI mentions as a site KPI next to map pack rank.",
+          "matchScore": 7
+        }
+      ]
+    },
+    {
+      "id": "f244d730-daae-4beb-9bd3-1314406e0f9c",
+      "guid": "f244d730-daae-4beb-9bd3-1314406e0f9c",
+      "title": "He Makes $25K/Month From Google Reviews (2 Hrs/Year Per Client) - Ep. #356",
+      "date": "2026-11-27",
+      "publishDate": "2026-11-27",
+      "publishedAt": "2026-11-27T11:00:01.000Z",
+      "episodeNumber": 356,
+      "audioUrl": "https://anchor.fm/s/10796c924/podcast/play/130208930/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F437765433-44100-2-34a52a66ac0238.mp3",
+      "descriptionExcerpt": "Kevin was a school counselor with two boys and zero tech skills. Every morning at 7, he made three cold calls from his car on the way to work. Four years later, his little Google review business does about $25K a month, and he finally quit his job this August. We get into his 30 second cold call ope",
+      "description": "Kevin was a school counselor with two boys and zero tech skills. Every morning at 7, he made three cold calls from his car on the way to work. Four years later, his little Google review business does about $25K a month, and he finally quit his job this August. We get into his 30 second cold call opener, the 18 cent card he hands out at pizza shops, why each client is worth about $57K, and the exact steps to land your first $300/month client with nothing but a Gmail account. Get Kevin's free course, Zero to Local Hero: https://www.localheroblueprint.com Join Kevin's community, HighLevel Compound: https://www.skool.com/highlevelcompound Kevin's YouTube channel: https://www.youtube.com/@ItsKevinPatrick Enjoy!",
+      "source": "rss+research",
+      "duration": "00:50:37",
+      "durationSeconds": 3037,
+      "durationLabel": "50:37",
+      "tags": [
+        "Google Reviews",
+        "HighLevel",
+        "Cold Calling",
+        "Local Service",
+        "Recurring Revenue"
+      ],
+      "intelligence": [
+        {
+          "idea": "Run a Google review growth service for Melbourne cafes, salons and trades on HighLevel: in person QR or NFC review card plus automated review request texts after each visit, about A$300 a month per client, roughly 2 hours a year of upkeep each",
+          "ideaName": "Run a Google review growth service for Melbourne cafes, salons and trades on HighLevel: in person QR or NFC review card plus automated review request texts after each visit, about A$300 a month per client, roughly 2 hours a year of upkeep each",
+          "category": "Local B2B Service",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "First A$300/month client in 2 to 4 weeks",
+          "tools": [
+            "HighLevel (O already has two HighLevel connectors)",
+            "Printed QR or NFC review cards",
+            "Gmail account",
+            "Google Business Profile"
+          ],
+          "toolsNeeded": [
+            "HighLevel (O already has two HighLevel connectors)",
+            "Printed QR or NFC review cards",
+            "Gmail account",
+            "Google Business Profile"
+          ],
+          "revenue": "A$300 per client per month; 20 clients is about A$6K MRR, 80 clients about A$24K",
+          "revenueFigures": [
+            "Kevin's business does about US$25K/month",
+            "About 2 hours a year per client",
+            "Each client worth about US$57K lifetime by his maths",
+            "First client at US$300/month with just a Gmail account"
+          ],
+          "insight": "Direct fit with the MarvelUs client cycle step 'reviewed' and with digital support upsells. Overlaps the Ep. 347 HighLevel concierge play, so bundle them. Watch Kevin's free Zero to Local Hero course before building to copy his offer wording and onboarding.",
+          "notes": "Direct fit with the MarvelUs client cycle step 'reviewed' and with digital support upsells. Overlaps the Ep. 347 HighLevel concierge play, so bundle them. Watch Kevin's free Zero to Local Hero course before building to copy his offer wording and onboarding.",
+          "matchScore": 8
+        },
+        {
+          "idea": "Copy Kevin's habit: three 30 second cold calls every morning plus a low cost card left at venues, aimed at venues already on the sandwich-board and Decode directory lists, pitching only the review fix",
+          "ideaName": "Copy Kevin's habit: three 30 second cold calls every morning plus a low cost card left at venues, aimed at venues already on the sandwich-board and Decode directory lists, pitching only the review fix",
+          "category": "Sales Process",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "Start this week; judge after 30 days (about 60 calls)",
+          "tools": [
+            "Venue lists from sandwich-board and Decode",
+            "30 second opener script",
+            "Business cards (about 18 cents each in the US)"
+          ],
+          "toolsNeeded": [
+            "Venue lists from sandwich-board and Decode",
+            "30 second opener script",
+            "Business cards (about 18 cents each in the US)"
+          ],
+          "revenue": "Pipeline for the review service and MarvelUs digital support",
+          "revenueFigures": [
+            "Three calls a day for four years took Kevin from school counselor to full time"
+          ],
+          "insight": "O cannot easily do in person events, so the phone version suits him. Draft the 30 second opener in O's voice once Kevin's script is checked against the episode.",
+          "notes": "O cannot easily do in person events, so the phone version suits him. Draft the 30 second opener in O's voice once Kevin's script is checked against the episode.",
+          "matchScore": 7
+        },
+        {
+          "idea": "Bundle review generation into rank-and-rent tenant deals: when a site is rented, offer the tenant a reviews add on so their own profile catches up with the site's leads",
+          "ideaName": "Bundle review generation into rank-and-rent tenant deals: when a site is rented, offer the tenant a reviews add on so their own profile catches up with the site's leads",
+          "category": "Rank and Rent Upsell",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "Add to next tenant pitch",
+          "tools": [
+            "HighLevel",
+            "Rank-and-rent tenant list"
+          ],
+          "toolsNeeded": [
+            "HighLevel",
+            "Rank-and-rent tenant list"
+          ],
+          "revenue": "A$300 or US$200 to US$300 per tenant per month on top of rent",
+          "revenueFigures": [
+            "Kevin charges from US$300/month"
+          ],
+          "insight": "Raises revenue per rented site and makes tenants stickier. Only worth it once the first sites have paying tenants.",
+          "notes": "Raises revenue per rented site and makes tenants stickier. Only worth it once the first sites have paying tenants.",
+          "matchScore": 6
+        }
+      ]
+    },
+    {
       "id": "d0f39dec-a709-4a5a-abaa-c8d47d8db1f2",
       "guid": "d0f39dec-a709-4a5a-abaa-c8d47d8db1f2",
       "title": "She Makes $100K/Month From Mystery Shopping ($0 to Start) - Ep. #355",
@@ -5047,6 +5256,106 @@
         }
       ],
       "guid": "b6dc914e-be30-4fbe-b6c5-b7083ba1df35"
+    },
+    {
+      "id": "b6dc914e-be30-4fbe-b6c5-b7083ba1df35",
+      "guid": "b6dc914e-be30-4fbe-b6c5-b7083ba1df35",
+      "title": "He Lost His Job, Then Built a $11K/Month App - Ep. #312",
+      "date": "2026-06-26",
+      "publishDate": "2026-06-26",
+      "publishedAt": "2026-06-26T10:00:01.000Z",
+      "episodeNumber": 312,
+      "audioUrl": "https://anchor.fm/s/10796c924/podcast/play/122019754/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-27%2F426908505-44100-2-45348e811eff3.mp3",
+      "descriptionExcerpt": "Watch this on YouTube instead here: tkopod.co/p-ytAsk me a question on or off the show here: http://tkopod.co/p-askLearn more about me: http://tkopod.co/p-cjkFollow me on Twitter here: http://tkopod.co/p-xFree weekly business ideas newsletter: http://tkopod.co/p-nlShare this podcast: http://tkopod.c",
+      "description": "Watch this on YouTube instead here: tkopod.co/p-ytAsk me a question on or off the show here: http://tkopod.co/p-askLearn more about me: http://tkopod.co/p-cjkFollow me on Twitter here: http://tkopod.co/p-xFree weekly business ideas newsletter: http://tkopod.co/p-nlShare this podcast: http://tkopod.co/p-allScrape small business data: http://tkopod.co/p-os",
+      "source": "rss+research",
+      "duration": "00:25:46",
+      "durationSeconds": 1546,
+      "durationLabel": "25:46",
+      "tags": [
+        "SaaS",
+        "Build in Public",
+        "AEO",
+        "Content",
+        "MRR"
+      ],
+      "intelligence": [
+        {
+          "idea": "Turn real customer questions into resource articles on marvelus.cc, marvelus.wtf and the AI agent specialist directory so Google and AI tools pick them up, the way Post For Me does",
+          "ideaName": "Turn real customer questions into resource articles on marvelus.cc, marvelus.wtf and the AI agent specialist directory so Google and AI tools pick them up, the way Post For Me does",
+          "category": "Content SEO",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "2 to 4 weeks for a first batch of 10 articles",
+          "tools": [
+            "Questions from outreach replies and sales calls",
+            "Grok Bot drafting",
+            "Google Search Console connector"
+          ],
+          "toolsNeeded": [
+            "Questions from outreach replies and sales calls",
+            "Grok Bot drafting",
+            "Google Search Console connector"
+          ],
+          "revenue": "Inbound leads for MarvelUs; no direct revenue",
+          "revenueFigures": [
+            "Post For Me crossed US$10K MRR (title says about US$11K/month)",
+            "Their resource articles get picked up by Google, ChatGPT and Claude"
+          ],
+          "insight": "Pairs with the Ep. 357 AI visibility play and costs little. Use real wording from prospects, not keyword guesses.",
+          "notes": "Pairs with the Ep. 357 AI visibility play and costs little. Use real wording from prospects, not keyword guesses.",
+          "matchScore": 6
+        },
+        {
+          "idea": "Post open monthly revenue and lessons updates on X for one of O's own products (for example the AI agent specialist directory) to get attention without an audience",
+          "ideaName": "Post open monthly revenue and lessons updates on X for one of O's own products (for example the AI agent specialist directory) to get attention without an audience",
+          "category": "Audience Building",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "Monthly, starting with the next milestone",
+          "tools": [
+            "X account",
+            "Simple MRR or signup chart"
+          ],
+          "toolsNeeded": [
+            "X account",
+            "Simple MRR or signup chart"
+          ],
+          "revenue": "Indirect; attention and backlinks",
+          "revenueFigures": [
+            "Caleb's open MRR posts on Twitter drove early attention"
+          ],
+          "insight": "Works best for a product with real numbers to share. Keep MarvelUs client details and pricing private, in line with O's rule on public profiles.",
+          "notes": "Works best for a product with real numbers to share. Keep MarvelUs client details and pricing private, in line with O's rule on public profiles.",
+          "matchScore": 5
+        },
+        {
+          "idea": "Build a small API style SaaS for a pain O knows first hand, such as scheduling social posts for local business clients from one dashboard, priced monthly",
+          "ideaName": "Build a small API style SaaS for a pain O knows first hand, such as scheduling social posts for local business clients from one dashboard, priced monthly",
+          "category": "Micro SaaS",
+          "barrier": "Medium",
+          "barrierLevel": "Medium",
+          "timeline": "2 to 3 months to an MVP on Replit free tier and Supabase",
+          "tools": [
+            "Replit (free tier)",
+            "Supabase",
+            "Stripe"
+          ],
+          "toolsNeeded": [
+            "Replit (free tier)",
+            "Supabase",
+            "Stripe"
+          ],
+          "revenue": "Post For Me reached about US$10K to US$11K MRR",
+          "revenueFigures": [
+            "Launched with almost no audience",
+            "Two founders after losing their jobs"
+          ],
+          "insight": "Lower priority: crowded space and O's edge is services. Worth revisiting only if MarvelUs clients keep asking for the same tool.",
+          "notes": "Lower priority: crowded space and O's edge is services. Worth revisiting only if MarvelUs clients keep asking for the same tool.",
+          "matchScore": 4
+        }
+      ]
     },
     {
       "id": "8296612e-b535-4a3a-801b-b2e7fa825bbb",
@@ -12940,18 +13249,19 @@
   ],
   "feed": {
     "title": "The Koerner Office",
-    "updatedAt": "2026-11-25T00:20:00Z",
-    "lastBuilt": "2026-11-25T00:20:00Z"
+    "updatedAt": "2026-12-02T00:20:00Z",
+    "lastBuilt": "2026-12-02T00:20:00Z"
   },
   "intelligenceMeta": {
-    "processedEpisodes": 2,
-    "note": "RSS+research batch 355 (Mercedes Eckert, mystery shopping middleman US$1.5M/yr) and 354 (Lazybooks launch week, US$100 validation). Blurb based cards; validate against YouTube.",
+    "processedEpisodes": 3,
+    "note": "RSS+research batch 357 (AI search visibility service, Tally), 356 (Kevin, Google reviews US$25K/month) and backlog 312 (Post For Me SaaS). Blurb based cards; validate high scores against YouTube.",
     "lastBatch": [
-      355,
-      354
+      357,
+      356,
+      312
     ],
-    "lastRunAt": "2026-11-25T00:20:00.000Z",
-    "lastUpdated": "2026-11-25T00:20:00.000Z",
-    "latestEpisode": 355
+    "lastRunAt": "2026-12-02T00:20:00.000Z",
+    "lastUpdated": "2026-12-02T00:20:00.000Z",
+    "latestEpisode": 357
   }
 }
