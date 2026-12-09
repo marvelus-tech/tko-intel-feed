@@ -1,6 +1,222 @@
 {
   "episodes": [
     {
+      "id": "8b3c835f-2c97-481d-974e-ab3d541a2072",
+      "guid": "8b3c835f-2c97-481d-974e-ab3d541a2072",
+      "title": "$174K in 12 Weeks With Grokbot AI Agents - Ep. #359",
+      "date": "2026-12-08",
+      "publishDate": "2026-12-08",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "episodeNumber": 359,
+      "audioUrl": "https://anchor.fm/s/10796c924/podcast/play/130926958/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F438751740-44100-2-97cb679f7ac8e8.mp3",
+      "descriptionExcerpt": "Lazybooks is the QuickBooks alternative I built. AI does your books for $19/month, and your first 30 days are free: https://lazybooks.com/ ━ Check out my newsletter at https://TKOPOD.com and join my community at https://TKOwners.com --- Dave has been making money online for 28 years. He started by s",
+      "description": "Lazybooks is the QuickBooks alternative I built. AI does your books for $19/month, and your first 30 days are free: https://lazybooks.com/ ━ Check out my newsletter at https://TKOPOD.com and join my community at https://TKOwners.com --- Dave has been making money online for 28 years. He started by selling old Hot Wheels on eBay, then taught what he knew in a TV infomercial that did over $140 million in sales. Today he runs a team of AI bots, and in the last 12 weeks he's sold $174K worth of classes. We get into his real numbers, how he finds buyers without running ads, what to charge, and the simple playbook anyone can copy: take something you already know, let AI help you turn it into a class, and borrow someone else's audience to sell it. Stick around for the story that made him cry right here in my studio. Find Dave: https://daveespino.com Run a business like one of these, anywhere in the world? I want you on the show: http://TKOYES.COM Enjoy! --- Watch this on YouTube instead here: https://tkopod.co/p-yt Ask me a question on or off the show here: http://tkopod.co/p-ask Learn more about me: http://tkopod.co/p-cjk Follow me on Twitter here: http://tkopod.co/p-x Free weekly business ideas newsletter: http://tkopod.co/p-nl Share this podcast: http://tkopod.co/p-all Scrape small business data: http://tkopod.co/p-os ---",
+      "source": "rss+research",
+      "duration": "00:56:45",
+      "durationSeconds": 3405,
+      "durationLabel": "56:45",
+      "tags": [
+        "AI Agents",
+        "Online Courses",
+        "Audience Borrowing",
+        "Info Products",
+        "Class Business"
+      ],
+      "intelligence": [
+        {
+          "idea": "Offer a 'turn your expertise into a class' done with you service to Melbourne tradies, accountants and coaches: Grok Bot agents help them draft the course outline, lessons, emails and sales page, then MarvelUs launches it with a simple checkout and follow up voice or chat agent for buyers",
+          "ideaName": "Offer a 'turn your expertise into a class' done with you service to Melbourne tradies, accountants and coaches: Grok Bot agents help them draft the course outline, lessons, emails and sales page, then MarvelUs launches it with a simple checkout and follow up voice or chat agent for buyers",
+          "category": "Productized Service",
+          "barrier": "Medium",
+          "barrierLevel": "Medium",
+          "timeline": "Pilot with 1 local expert in 3 to 4 weeks; first paid build in 6 weeks",
+          "tools": [
+            "Grok Bot agents",
+            "Claude or ChatGPT for course drafting",
+            "Stripe checkout",
+            "HighLevel or Nolostsales for email and follow up",
+            "MarvelUs digital support chat or voice"
+          ],
+          "toolsNeeded": [
+            "Grok Bot agents",
+            "Claude or ChatGPT for course drafting",
+            "Stripe checkout",
+            "HighLevel or Nolostsales for email and follow up",
+            "MarvelUs digital support chat or voice"
+          ],
+          "revenue": "A$2K to A$5K setup per course plus A$300 to A$800/month for the agent and follow up",
+          "revenueFigures": [
+            "Dave sold US$174K of classes in 12 weeks with a team of AI bots",
+            "No ads; audience borrowed from partners",
+            "Original TV infomercial did over US$140M in sales"
+          ],
+          "insight": "Fits the Grok Bot agents story directly and gives MarvelUs a recurring digital support upsell. Start with one Melbourne expert who already has a following (Decode or sandwich-board venue owners are warm leads). Prove it on one course before packaging.",
+          "notes": "Fits the Grok Bot agents story directly and gives MarvelUs a recurring digital support upsell. Start with one Melbourne expert who already has a following (Decode or sandwich-board venue owners are warm leads). Prove it on one course before packaging.",
+          "matchScore": 8
+        },
+        {
+          "idea": "Run an audience borrowing partner program: find Melbourne newsletters, Facebook groups and local venue owners with audiences, and pitch them a revenue share on a class or digital product MarvelUs builds, selling through their list with no ad spend",
+          "ideaName": "Run an audience borrowing partner program: find Melbourne newsletters, Facebook groups and local venue owners with audiences, and pitch them a revenue share on a class or digital product MarvelUs builds, selling through their list with no ad spend",
+          "category": "Distribution Play",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "First partner conversation this week; first joint launch in 4 to 6 weeks",
+          "tools": [
+            "Facebook groups (Decode Footscray, Decode St Kilda, Self-Care Melb)",
+            "Grok Bot outreach drafts",
+            "Stripe or HighLevel affiliate tracking",
+            "Shared landing page"
+          ],
+          "toolsNeeded": [
+            "Facebook groups (Decode Footscray, Decode St Kilda, Self-Care Melb)",
+            "Grok Bot outreach drafts",
+            "Stripe or HighLevel affiliate tracking",
+            "Shared landing page"
+          ],
+          "revenue": "Typical 30% to 50% rev share; one launch to a 2K list could be A$3K to A$10K",
+          "revenueFigures": [
+            "Dave finds buyers without running ads by borrowing other people's audiences"
+          ],
+          "insight": "Matches the existing soft-share group network and partner voice: partners pass on value to their customers. Low cost, draft then approve, pairs with the class service above.",
+          "notes": "Matches the existing soft-share group network and partner voice: partners pass on value to their customers. Low cost, draft then approve, pairs with the class service above.",
+          "matchScore": 7
+        },
+        {
+          "idea": "Sell Grok Bot agent teams as a managed 'AI staff' retainer for solo experts: one bot handles inbound questions, one drafts content, one chases leads, reported weekly",
+          "ideaName": "Sell Grok Bot agent teams as a managed 'AI staff' retainer for solo experts: one bot handles inbound questions, one drafts content, one chases leads, reported weekly",
+          "category": "Recurring Service",
+          "barrier": "Medium",
+          "barrierLevel": "Medium",
+          "timeline": "Demo in 2 weeks; first retainer in 4 to 6 weeks",
+          "tools": [
+            "Grok Bot agents",
+            "HighLevel",
+            "MarvelUs voice and chat",
+            "Weekly report template"
+          ],
+          "toolsNeeded": [
+            "Grok Bot agents",
+            "HighLevel",
+            "MarvelUs voice and chat",
+            "Weekly report template"
+          ],
+          "revenue": "A$500 to A$1,500/month per client",
+          "revenueFigures": [
+            "Dave runs a team of AI bots across his class business"
+          ],
+          "insight": "Story of a real operator running bots gives social proof for the Grok Bot offer. Packaging and proof are the gaps, not the tech.",
+          "notes": "Story of a real operator running bots gives social proof for the Grok Bot offer. Packaging and proof are the gaps, not the tech.",
+          "matchScore": 6
+        }
+      ]
+    },
+    {
+      "id": "1ac5d4f0-98bf-4b8f-971b-2fb1b7ec4d3e",
+      "guid": "1ac5d4f0-98bf-4b8f-971b-2fb1b7ec4d3e",
+      "title": "10 Simple Businesses From the Book Behind Buffett's Billions - Ep. #358",
+      "date": "2026-12-04",
+      "publishDate": "2026-12-04",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "episodeNumber": 358,
+      "audioUrl": "https://anchor.fm/s/10796c924/podcast/play/130663706/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438386722-44100-2-40b12d5701e98.mp3",
+      "descriptionExcerpt": "FREE field guide with all 10 business ideas from this episode: https://nothing-is-new-tko.netlify.app Warren Buffett's first real business was a $25 pinball machine in a barbershop. The idea matches a 1936 book of business ideas he memorized as a kid, so I read it and pulled the 10 that still work. ",
+      "description": "FREE field guide with all 10 business ideas from this episode: https://nothing-is-new-tko.netlify.app Warren Buffett's first real business was a $25 pinball machine in a barbershop. The idea matches a 1936 book of business ideas he memorized as a kid, so I read it and pulled the 10 that still work. ━ Lazybooks is the QuickBooks alternative I built. AI does your books for $19/month, and your first 30 days are free: https://lazybooks.com/ ━ Check out my newsletter at https://TKOPOD.com and join my community at https://TKOwners.com --- Warren Buffett died at 96. Before he became the greatest investor of all time, he was a kid with a library book called One Thousand Ways to Make a Thousand Dollars, which he basically memorized. It came out in 1936, in the middle of the Great Depression, and it's full of real people, real towns and real numbers. There's a guy cleaning beer lines for a dollar a bar, a 77 year old widow who sold a million worms, and a man who turned three penny scales into 70. I got the book, read it, and pulled my 10 favorite ideas, plus the modern version of each one you could start this month. Episodes I mentioned: Stump grinding: https://youtu.be/awzWbwtmOd4 Shared postcard ads: https://youtu.be/Y4pvrjtb1cI Jerky racks in gas stations: https://youtu.be/YoD0hFqX9W8 Run a business like one of these, anywhere in the world? I want you on the show: http://TKOYES.COM Enjoy! --- Watch this on YouTube instead here: https://tkopod.co/p-yt Ask me a question on or off the show here: http://tkopod.co/p-ask Learn more about me: http://tkopod.co/p-cjk Follow me on Twitter here: http://tkopod.co/p-x Free weekly business ideas newsletter: http://tkopod.co/p-nl Share this podcast: http://tkopod.co/p-all Scrape small business data: http://tkopod.co/p-os ---",
+      "source": "rss+research",
+      "duration": "00:28:58",
+      "durationSeconds": 1738,
+      "durationLabel": "28:58",
+      "tags": [
+        "Business Ideas",
+        "Buffett",
+        "Lead Magnet",
+        "Local Service",
+        "Side Hustle"
+      ],
+      "intelligence": [
+        {
+          "idea": "Run the modern 'beer line cleaning' play in Melbourne: monthly cleaning of draught lines for pubs and cafes, with MarvelUs SEO and a Google profile as the upsell once you are in the door",
+          "ideaName": "Run the modern 'beer line cleaning' play in Melbourne: monthly cleaning of draught lines for pubs and cafes, with MarvelUs SEO and a Google profile as the upsell once you are in the door",
+          "category": "Local Service",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "First pub in 2 weeks; 10 accounts in 3 months",
+          "tools": [
+            "Line cleaning kit and training",
+            "Google Maps prospect list",
+            "Nolostsales missed call and quote follow up",
+            "Invoice app"
+          ],
+          "toolsNeeded": [
+            "Line cleaning kit and training",
+            "Google Maps prospect list",
+            "Nolostsales missed call and quote follow up",
+            "Invoice app"
+          ],
+          "revenue": "Original was US$1 per bar; modern route is about A$60 to A$150 per visit, 20 venues monthly is A$1.2K to A$3K",
+          "revenueFigures": [
+            "Book example: a man cleaning beer lines for a dollar a bar"
+          ],
+          "insight": "Pubs are already a door MarvelUs knocks on for the sandwich-board business. Physical service is off brand for the tech line, so treat as a cash side play or sell the route to an operator.",
+          "notes": "Pubs are already a door MarvelUs knocks on for the sandwich-board business. Physical service is off brand for the tech line, so treat as a cash side play or sell the route to an operator.",
+          "matchScore": 5
+        },
+        {
+          "idea": "Productize the 'nothing is new' format: publish a free field guide of 10 old ideas with the modern version for each, as a lead magnet for MarvelUs Business Assessment, localized to Melbourne suburbs",
+          "ideaName": "Productize the 'nothing is new' format: publish a free field guide of 10 old ideas with the modern version for each, as a lead magnet for MarvelUs Business Assessment, localized to Melbourne suburbs",
+          "category": "Lead Magnet",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "Guide in 1 week; first leads in 2 to 3 weeks",
+          "tools": [
+            "Grok Bot for research and layout",
+            "Netlify or GitHub Pages",
+            "HighLevel email capture",
+            "Facebook group soft shares"
+          ],
+          "toolsNeeded": [
+            "Grok Bot for research and layout",
+            "Netlify or GitHub Pages",
+            "HighLevel email capture",
+            "Facebook group soft shares"
+          ],
+          "revenue": "Feeds Business Assessment sales; indirect, no direct revenue",
+          "revenueFigures": [
+            "Chris gives the free field guide at nothing-is-new-tko.netlify.app and uses it to grow his list"
+          ],
+          "insight": "Easy copy of a working funnel. Use it as a gateway to the Revenue Capture Assessment and the free AI visibility check. Also fits Pike style pain point content.",
+          "notes": "Easy copy of a working funnel. Use it as a gateway to the Revenue Capture Assessment and the free AI visibility check. Also fits Pike style pain point content.",
+          "matchScore": 7
+        },
+        {
+          "idea": "Rank and rent a niche from the book's evergreen list, for example worm or compost supply, penny scale style vending and shared postcard ads, checked with the Thumbtack near me method before building any site",
+          "ideaName": "Rank and rent a niche from the book's evergreen list, for example worm or compost supply, penny scale style vending and shared postcard ads, checked with the Thumbtack near me method before building any site",
+          "category": "Rank and Rent",
+          "barrier": "Low",
+          "barrierLevel": "Low",
+          "timeline": "Niche check in 3 days; ranked site in 8 to 12 weeks",
+          "tools": [
+            "Thumbtack near me categories",
+            "Google Maps check",
+            "MarvelUs SEO",
+            "Nolostsales call tracking"
+          ],
+          "toolsNeeded": [
+            "Thumbtack near me categories",
+            "Google Maps check",
+            "MarvelUs SEO",
+            "Nolostsales call tracking"
+          ],
+          "revenue": "A$500 to A$1,500/month per rented site once ranking",
+          "revenueFigures": [
+            "Book examples: 77 year old widow sold a million worms; three penny scales became 70"
+          ],
+          "insight": "Only worth it if a niche passes the Maps or organic check in a Melbourne suburb. Use the episode as a brainstorm seed, not a pick.",
+          "notes": "Only worth it if a niche passes the Maps or organic check in a Melbourne suburb. Use the episode as a brainstorm seed, not a pick.",
+          "matchScore": 5
+        }
+      ]
+    },
+    {
       "id": "678298c9-d9f4-4c1a-ac62-cd2a48059292",
       "guid": "678298c9-d9f4-4c1a-ac62-cd2a48059292",
       "title": "The $1,500/Month Service Almost Nobody Offers Yet - Ep. #357",
@@ -13249,19 +13465,18 @@
   ],
   "feed": {
     "title": "The Koerner Office",
-    "updatedAt": "2026-12-02T00:20:00Z",
-    "lastBuilt": "2026-12-02T00:20:00Z"
+    "updatedAt": "2026-12-09T00:10:00.000Z",
+    "lastBuilt": "2026-12-09T00:10:00.000Z"
   },
   "intelligenceMeta": {
-    "processedEpisodes": 3,
-    "note": "RSS+research batch 357 (AI search visibility service, Tally), 356 (Kevin, Google reviews US$25K/month) and backlog 312 (Post For Me SaaS). Blurb based cards; validate high scores against YouTube.",
+    "processedEpisodes": 5,
+    "note": "RSS+research batch 359 (Dave Espino, AI class business, $174K in 12 weeks) and 358 (Buffett book, 10 simple businesses). Blurb based cards. Backlog: none missing by guid.",
     "lastBatch": [
-      357,
-      356,
-      312
+      359,
+      358
     ],
-    "lastRunAt": "2026-12-02T00:20:00.000Z",
-    "lastUpdated": "2026-12-02T00:20:00.000Z",
-    "latestEpisode": 357
+    "lastRunAt": "2026-12-09T00:10:00.000Z",
+    "lastUpdated": "2026-12-09T00:10:00.000Z",
+    "latestEpisode": 359
   }
 }
